@@ -3,10 +3,20 @@
 All notable changes to this project are documented in this file.
 The version format corresponds to `VERSION.md`.
 
+## [0.1.0-alpha.5] - 2026-06-22
+
+### Added
+- Enhanced `JVMAsmPrinter.cpp` to emit structured Jasmin JVM assembly:
+  - Class headers (`.class public <Name>`, `.super java/lang/Object`).
+  - Method headers (`.method public static <Name>()V`).
+  - Method limit directives (`.limit stack 16`, `.limit locals 16`).
+  - Method closures (`.end method`).
+
 ## [0.1.0-alpha.4] - 2026-06-22
 
 ### Added
 - Expanded TableGen instruction definitions in `llvm/lib/Target/JVM/JVMInstrInfo.td`:
+  - Defined explicit branch target operand `brtarget : Operand<OtherVT>`.
   - 64-bit integer arithmetic: `LADD`, `LSUB`, `LMUL`, `LDIV`, `LLOAD`, `LSTORE`, `LRETURN`.
   - Floating point arithmetic: `FADD`, `FSUB`, `FMUL`, `FDIV`, `DADD`, `DSUB`, `DMUL`, `DDIV`.
   - Bitwise operations and shifts: `IAND`, `IOR`, `IXOR`, `ISHL`, `ISHR`, `IUSHR`.
