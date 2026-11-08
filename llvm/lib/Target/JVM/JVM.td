@@ -35,6 +35,7 @@ include "JVMBytecodeFormats.td"
 //===----------------------------------------------------------------------===//
 
 include "JVMRegisterInfo.td"
+include "JVMCallingConv.td"
 include "JVMInstrInfo.td"
 
 def JVMInstrInfo : InstrInfo;

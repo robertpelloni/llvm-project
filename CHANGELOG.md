@@ -3,6 +3,14 @@
 All notable changes to this project are documented in this file.
 The version format corresponds to `VERSION.md`.
 
+## [0.1.0-alpha.6] - 2026-06-22
+
+### Added
+- Created `JVMCallingConv.td` defining calling conventions:
+  - `RetCC_JVM`: Return value mapping for i32, i64, f32, f64.
+  - `CC_JVM`: Argument mapping with i1/i8/i16 promotion to i32, register allocation (`R0`-`R3`, `L0`-`L1`), and stack fallbacks.
+- Updated `llvm/lib/Target/JVM/CMakeLists.txt` to generate `JVMGenCallingConv.inc`.
+
 ## [0.1.0-alpha.5] - 2026-06-22
 
 ### Added
