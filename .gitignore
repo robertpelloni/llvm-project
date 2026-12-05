@@ -92,3 +92,9 @@ pythonenv*
 # Rust build output (never track)
 target/
 **/target/
+
+# CMake build output (never track)
+build/
+**/build/
+CMakeCache.txt
+CMakeFiles/
